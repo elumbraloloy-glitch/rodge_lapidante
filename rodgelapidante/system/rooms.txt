@@ -1,0 +1,17 @@
+ROOM_NUMBER|ROOM_TYPE|PRICE|AVAILABLE
+102|single|100|1
+103|single|100|1
+104|single|100|1
+105|single|100|1
+230|single|2000|1
+201|double|150|1
+202|double|150|1
+203|double|150|1
+204|double|150|1
+301|suite|250|1
+302|suite|250|1
+303|suite|250|1
+304|suite|250|1
+305|suite|250|1
+101|double|200|1
+10|suite|3|1

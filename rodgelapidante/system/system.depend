@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1765430949 source:c:\users\user\documents\rodgelapidante\system\main.cpp
+	<iostream>
+	<fstream>
+	<vector>
+	<string>
+	<sstream>
+	<ctime>
+	<iomanip>
+	<algorithm>
+	<random>
+	<chrono>
+	<direct.h>
+	<limits>
+	<ios>
+	<conio.h>
+
